@@ -18,7 +18,7 @@
 * Cleaner ModSettings UI: Replaced On/Off toggles with Yes/No selectors, with conditional sub-options that appear only when relevant, and included a **Reset to defaults?** option.
 
 ## Requirements/Dependencies
-* The Long Dark (v2.58+)
+* The Long Dark (tested on v2.61)
 * MelonLoader (v0.7.2)
 * ModSettings
 
