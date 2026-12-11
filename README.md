@@ -46,7 +46,7 @@
 * If you encounter any, please report them on the [GitHub Issues](https://github.com/leatherneck6017/TLD-ArrowModRenewed/issues) page or contact me directly on the [TLD Modding Discord](https://discord.gg/tldmodding) (@leatherneck6017).
 
 ## AI Disclaimer
-* AI tools were consulted during the development of this mod as part of my learning process for exploring The Long Dark's IL2CPP APIs, Harmony patching, and troubleshooting. All code was tested and verified in-game.
+* AI tools were used during development for research and troubleshooting. All code was reviewed and tested in-game.
 
 ## Credits
 * Original mod by [**ttr**](https://github.com/ttr) - updated and maintained by [leatherneck6017](https://github.com/leatherneck6017).
