@@ -4,6 +4,12 @@ VisualStudioVersion = 18.12.12412.261 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArrowModRenewed", "ArrowModRenewed.csproj", "{78E8D25E-A813-84F6-9B7F-6D7595075037}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "imgs", "imgs", "{6B1F4C2E-3A7D-4E58-9C21-7D0E5A8B3F14}"
+	ProjectSection(SolutionItems) = preProject
+		imgs\ArrowModRenewed-thumbnail-4k.png = imgs\ArrowModRenewed-thumbnail-4k.png
+		imgs\ArrowModRenewed-thumbnail.png = imgs\ArrowModRenewed-thumbnail.png
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
